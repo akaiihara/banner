@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    body {
+      font-family: sans-serif;
+      color: white;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    .top {
+      display: flex;
+      height: 50px;
+    }
+
+    .header {
+      width: 30%;
+      background: #1f3347;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu {
+      width: 70%;
+      background: #ef476f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero {
+      height: 240px;
+      background: #4a89dc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .middle {
+      display: flex;
+      height: 220px;
+    }
+
+    .main {
+      width: 50%;
+      background: #1f3347;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .empty {
+      width: 25%;
+      background: white;
+    }
+
+    .right {
+      width: 25%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .image {
+      height: 50%;
+      background: #88d4d8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .extra {
+      height: 50%;
+      background: #52b788;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .banner {
+      height: 75px;
+      background: #ffd166;
+      color: #222;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="header">HEADER</div>
+    <div class="menu">MENU</div>
+  </div>
+
+  <div class="hero">HERO</div>
+
+  <div class="middle">
+    <div class="main">MAIN</div>
+    <div class="empty"></div>
+    <div class="right">
+      <div class="image">IMAGE</div>
+      <div class="extra">EXTRA</div>
+    </div>
+  </div>
+
+  <div class="banner">BANNER</div>
+</body>
+</html>
